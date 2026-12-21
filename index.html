@@ -206,8 +206,9 @@
 
   </main>
   <footer>
-    <p class="copyright">© - 2026 </p>
+    <p class="copyright">© - <span id="anio">2026</span></p>
   </footer>
+  <script>document.getElementById('anio').textContent = new Date().getFullYear();</script>
   <script src="js/spa-navigation.js"></script>
   <script src="js/codex.js"></script>
 </body>
