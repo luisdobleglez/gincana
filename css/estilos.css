@@ -182,6 +182,14 @@ header a.logo {
   flex-direction: column;
   margin: 2.5vw;
   opacity: .6;
+  /* Solo la cámara, el logo y el título son clicables, no los huecos vacíos */
+  pointer-events: none;
+
+  & svg,
+  & img,
+  & h2 {
+    pointer-events: auto;
+  }
 
   & hgroup {
     margin-top:90px;
@@ -215,6 +223,9 @@ header a.logo {
     font-size: calc(var(--uni) * 2);
     font-weight: 700;
     text-align: center;
+    /* Ancho del texto, no de toda la línea, para que la mano solo salga sobre el título */
+    width: fit-content;
+    margin-inline: auto;
 
     & span {
       display: block;
